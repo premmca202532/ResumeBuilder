@@ -1,14 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Resume Builder</title>
-<link rel="stylesheet" href="style.css">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Resume Builder</h1>
-<input id="name" placeholder="Enter Name">
-<button onclick="generate()">Generate</button>
-<h2 id="output"></h2>
+
+<h1>Online Resume Builder</h1>
+
+<div class="container">
+
+    <div class="form-box">
+        <h2>Enter Your Details</h2>
+
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="text" id="address" placeholder="Address">
+
+        <textarea id="summary" placeholder="Career Objective"></textarea>
+        <textarea id="education" placeholder="Education Details"></textarea>
+        <textarea id="skills" placeholder="Skills"></textarea>
+        <textarea id="experience" placeholder="Experience / Projects"></textarea>
+
+        <button onclick="generateResume()">Generate Resume</button>
+        <button onclick="window.print()">Download / Print Resume</button>
+    </div>
+
+    <div class="resume-box" id="resume">
+        <h2>Your Resume Preview</h2>
+        <p>Fill the form and click Generate Resume.</p>
+    </div>
+
+</div>
 
 <script src="script.js"></script>
 </body>
