@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dfe9f3, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+}
+
+.form-box, .resume-box {
+    width: 50%;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 3px solid #1e3a8a;
+    padding-bottom: 10px;
+}
+
+.resume-header h2 {
+    color: #1e3a8a;
+    margin-bottom: 5px;
+}
+
+.section {
+    margin-top: 18px;
+}
+
+.section h3 {
+    color: #1e3a8a;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.section p {
+    line-height: 1.6;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #resume, #resume * {
+        visibility: visible;
+    }
+
+    #resume {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 90%;
+        box-shadow: none;
+    }
+}
